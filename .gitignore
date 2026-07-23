@@ -1,0 +1,38 @@
+# Environment / secrets
+.env
+*.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.Python
+
+# Generated index artifacts (rebuild locally with `python src/build_index.py`)
+outputs/*.index
+outputs/*.pkl
+outputs/chunks.json
+outputs/backend.txt
+outputs/eval_results.json
+
+# Test / cache
+.pytest_cache/
+.cache/
+*.log
+
+# Gradio
+gradio_cached_examples/
+flagged/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
